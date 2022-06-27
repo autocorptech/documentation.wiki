@@ -52,7 +52,7 @@ The most effective/reliable method would be pre-initializing the api object, as 
   </script>
   ```
 
-### Push data into the datalayer <a href="#push-data-into-the-datalayer" id="push-data-into-the-datalayer">#</a>
+### Push data into the datalayer
 
 * After the api object is initialized, either by the api core or by your own action, you can push data into the datalayer, which will, in effect, expose it for use in the widget.  See [Known Structures](#known-structures) below to see what fields are available, as well as their types.
 
