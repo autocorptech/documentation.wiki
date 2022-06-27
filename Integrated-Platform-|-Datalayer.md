@@ -51,6 +51,8 @@ The most effective/reliable method would be pre-initializing the api object, as 
     get: (...args) => window.askAva.datalayer.get(...args),
   }
 </script>
+
+<script src="https://assets.askava.ai/v1/bootstrap.js?widgetId=EJNZ0jqzoO6J" async defer></script>
 ```
 
 </details>
