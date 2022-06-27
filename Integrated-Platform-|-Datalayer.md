@@ -10,6 +10,8 @@ Before getting into the setup, there are just a couple of things to keep in mind
 
 ## Setup
 
+[_A collection of install/usage patterns can be found here_](../Integrated-Platform-%7C-Datalayer---Examples)
+
 The datalayer is an "always-on" feature, so it will be available to you as soon as the api has hydrated.  In order to use it, you will need to either:
 
 a. pre-initialize the api object, or;
@@ -20,42 +22,7 @@ The most effective/reliable method would be pre-initializing the api object, as 
 
 ### Pre-initialize the API Object
 
-<details>
-<summary>Complete Example</summary>
-
-```ts
-<script type="application/javascript">
-  window.askAva = (window.askAva || {
-    datalayer: []
-  });
-
-  window.askAva.datalayer.push("asset", {
-    status: 'New',
-    year: '2022',
-    make: 'Mazda',
-    model: 'CX-30',
-    trim: 'GT w/Turbo',
-    exteriorColor : 'Red',
-    vin : '3MVDMBDYXNM433197', 
-    msrp : '40450', 
-    displayedPrice : '40450',
-    engine : '2.5L 4cyl',
-    transmission : 'Automatic',
-    interiorColor : 'Black',
-    stockNumber : 'N433197'
-  });
-
-  // Optional - define a function wrapper, to make accessing the datalayer easier
-  const askAvaData = {
-    push: (...args) => window.askAva.datalayer.push(...args),
-    get: (...args) => window.askAva.datalayer.get(...args),
-  }
-</script>
-
-<script src="https://assets.askava.ai/v1/bootstrap.js?widgetId=EJNZ0jqzoO6J" async defer></script>
-```
-
-</details>
+[_An example can be found here_](Integrated-Platform-%7C-Datalayer---Examples#pre-initializing-the-api-object)
 
 * Before you can use the datalayer, there needs to be an array to push into.  When pre-initializing the api object, you are creating your own array, and the core api layer will reuse that object.
   
