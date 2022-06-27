@@ -53,7 +53,8 @@ The most effective/reliable method would be pre-initializing the api object, as 
       engine : '1.5L 4cyl',
       transmission : 'Automatic',
       interiorColor : 'Othr',
-      stockNumber : 'N104982A'
+      stockNumber : 'N104982A',
+      imageUrl: 'https://images.edealer.ca/13/56926/106810919.jpeg'
     })
   </script>
   ```
