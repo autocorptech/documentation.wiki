@@ -21,7 +21,8 @@
     engine : '2.5L 4cyl',
     transmission : 'Automatic',
     interiorColor : 'Black',
-    stockNumber : 'N433197'
+    stockNumber : 'N433197',
+    imageUrl: 'https://images.edealer.ca/13/56926/106810919.jpeg'
   });
 
   // Optional - define a function wrapper, to make accessing the datalayer easier
