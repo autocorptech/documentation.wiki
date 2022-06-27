@@ -1,9 +1,8 @@
-# The Integrated Platform - Datalayer  <a href="#the-integrated-platform-datalayer" id="the-integrated-platform-datalayer">#</a>
+# The Integrated Platform - Datalayer
 
 The purpose behind implementing a datalayer for the Integrated Platform is to provide a simple, fairly standard method for sharing data between the host (dealer) website, and the application itself.  This will enable Ava to use more contextually relevant information in  the various API calls between the client and the server.
 
-## Setup   <a href="#setup" id="setup">#</a>
-
+## Setup
 
 The datalayer is an "always-on" feature, so it will be available to you as soon as the api has hydrated.  In order to use it, you will need to either:
 
@@ -12,7 +11,7 @@ b. wait for the api to finish loading
 
 The most effective/reliable method would be pre-initializing the api object, as outlined below.  Additionaly methods will also be included.
 
-### Pre-initialize the API Object  <a href="#pre-initialize-the-api-object" id="pre-initialize-the-api-object">#</a>
+### Pre-initialize the API Object
 
 <details>
 <summary>Complete Example</summary>
@@ -77,7 +76,7 @@ The most effective/reliable method would be pre-initializing the api object, as 
   </script>
   ```
 
-## Datalayer Access Interfaces <a href="#datalayer-access-interfaces" id="datalayer-access-interfaces">#</a>
+## Datalayer Access Interfaces
 
 The datalayer has methods which provide access to some basic CRUD functionality:
 
@@ -101,7 +100,7 @@ The datalayer has methods which provide access to some basic CRUD functionality:
     * The `type` parameter is the same as defined above for the [push method](#push-method)
     * The `query` parameter defines additional constraints to match against when retrieving a record.
 
-## Known structures <a href="#known-structures" id="known-structures">#</a>
+## Known structures
 
 1. Asset Information
   * `StructType` type parameter: `asset`
@@ -124,6 +123,6 @@ type AssetInfo = {
 }
 ```
 
-## Querying data <a href="#querying-data" id="querying-data">#</a>
+## Querying data
 
 _**NOT YET IMPLEMENTED**_
