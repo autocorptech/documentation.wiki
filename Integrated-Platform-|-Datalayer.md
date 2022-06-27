@@ -2,14 +2,21 @@
 
 The purpose behind implementing a datalayer for the Integrated Platform is to provide a simple, fairly standard method for sharing data between the host (dealer) website, and the application itself.  This will enable Ava to use more contextually relevant information in  the various API calls between the client and the server.
 
+## Critical Considerations
+
+Before getting into the setup, there are just a couple of things to keep in mind when using the datalayer:
+
+* In the examples outlined below, you will see that the full path to the datalayer is referenced each time it is used.  This is because the reference to the array may change after the api initializes. i.e. if you save a reference to the [push()](#push-method) method before the api loads, then you will be pushing to the wrong object after the load finishes, and the app won't see your data.
+
 ## Setup
 
 The datalayer is an "always-on" feature, so it will be available to you as soon as the api has hydrated.  In order to use it, you will need to either:
 
 a. pre-initialize the api object, or;
+
 b. wait for the api to finish loading
 
-The most effective/reliable method would be pre-initializing the api object, as outlined below.  Additionaly methods will also be included.
+The most effective/reliable method would be pre-initializing the api object, as outlined [below](#pre-initialize-the-api-object).  Additional methods will also be included in the [advanced usage](#advanced-usage) section.
 
 ### Pre-initialize the API Object
 
@@ -36,7 +43,13 @@ The most effective/reliable method would be pre-initializing the api object, as 
     transmission : 'Automatic',
     interiorColor : 'Black',
     stockNumber : 'N433197'
-  })
+  });
+
+  // Optional - define a function wrapper, to make accessing the datalayer easier
+  const askAvaData = {
+    push: (...args) => window.askAva.datalayer.push(...args),
+    get: (...args) => window.askAva.datalayer.get(...args),
+  }
 </script>
 ```
 
@@ -126,3 +139,7 @@ type AssetInfo = {
 ## Querying data
 
 _**NOT YET IMPLEMENTED**_
+
+## Advanced Usage
+
+* Waiting for api hydration **_TBD_**
