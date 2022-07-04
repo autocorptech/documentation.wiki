@@ -5,14 +5,14 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [
-      "Home.md"
-    ],
+    "exclude": [],
     "order": [
-      "Integrated-Platform: Datalayer.md"
+      "Integrated-Platform:Datalayer.md",
+      "Integrated-Platform:Datalayer:Examples.md",
+      "Integrated-Platform:Client-Side-Marketing-API.md"
     ]
   },
-  "separator": ":-",
+  "separator": ":",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
