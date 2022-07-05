@@ -1,5 +1,3 @@
-# AskAva Marketing API
-
 ## Getting Started
 
 To use the AskAva Marketing API, you must first have loaded the AskAva API.  The Marketing API is "global", so it can be used with either the bootstrap or the embed script on your page.  Directions on how to load these scripts would have come with the instructions on loading a CTA or an embedded form.
