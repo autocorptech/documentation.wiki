@@ -1,8 +1,7 @@
----
-index: true
----
+# AVA Documentation
+## Integrated Platform
+- [[Client-Side-Marketing-API|Client-Side-Marketing-API]]
+### Datalayer
 
-Welcome to the documentation wiki!
-
-- [[Integrated-Platform:-Client-Side-Marketing-API|Integrated-Platform:-Client-Side-Marketing-API]]
-- [Integrated-Platform:-Client-Side-Marketing-API](./Integrated-Platform:-Client-Side-Marketing-API.md)
+- [Datalayer](./Integrated Platform/Datalayer/Datalayer-index.md)
+  - [[Examples|Examples]]
