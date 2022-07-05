@@ -1,5 +1,5 @@
+---
 index: true
-
 ---
 
 Welcome to the documentation wiki!
