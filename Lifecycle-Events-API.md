@@ -1,39 +1,14 @@
 ## Getting Started
 
-To use the AskAva Marketing API, you must first have loaded the AskAva API.  The Marketing API is "global", so it can be used with either the bootstrap or the embed script on your page.  Directions on how to load these scripts would have come with the instructions on loading a CTA or an embedded form.
+To use the AskAva Lifecycle Events API, you must first have loaded the AskAva API.  The Lifecycle Events API is "global", so it can be used with either the bootstrap or the embed script on your page.  Directions on how to load these scripts would have come with the instructions on loading a CTA or an embedded form.
 
 _Note: It doesn't matter if either of these scripts are loaded more than once_
 
-## Marketing Campaigns
-
-Marketing campaigns are usually tracked by some common parameters in the URL.  These following parameters will be extracted from the URL and attached to your leads, which will in turn be delivered through lead delivery/notification:
-
-* `utm_campaign`
-* `utm_source`
-* `utm_medium`
-* `utm_content`
-* Parameters `s1` through `s5`
-
-These can be used any way that you see fit; they are for your benefit only.  If additional parameters should be tracked, please let us know.
-
-### Static Embeds
-
-In most cases, the AskAva API scripts will handle loading these marketing parameters into the Widget automatically.  However, in the case of the "Static Embed", there is no supporting API script, so these parameters will need to be added to the `src` attribute on the `<iframe>` element manually.
-
-The end result may look similar to this:
-
-```html
-<iframe src="https://widget.askava.ai/?<...other standard parameters...>&utm_campaign=1234567890"
-    ...other standard attributes...
-></iframe>
-```
-
----
 ---
 
-## App Lifecycle Events
+## Lifecycle Events
 
-A variety of events will be triggered throughout the lifecycle of the app.  You may attach "event listeners" to these via the Marketing API, so that you can use your own marketing pixels.
+A variety of events will be triggered throughout the lifecycle of the app.  You may attach "event listeners" to these via the Lifecycle Events API, so that you can fire your own actions when an event occurs.
 
 The available events are:
 
@@ -50,7 +25,7 @@ The available events are:
 
 ## Attaching Event Listeners
 
-You will need to create a function that will utilize the AskAva Marketing API to attach event listeners to the events listed above.  Attaching the event listeners is done with the `askAva.events()` method on the AskAva API.
+You will need to create a function that will utilize the Lifecycle Events API to attach event listeners to the events listed above.  Attaching the event listeners is done with the `askAva.events()` method on the AskAva API.
 
 You may create this function within a different `<script>` tag on your page:
 
@@ -92,7 +67,7 @@ You may create this function within a different `<script>` tag on your page:
 
 ## Defining OnLoad Function
 
-The AskAva API must have been successfully loaded before marketing event listeners can be attached.  To ensure it is available, you can attach an `onload` function using one of three different methods:
+The AskAva API must have been successfully loaded before Lifecycle Event listeners can be attached.  To ensure it is available, you can attach an `onload` function using one of three different methods:
 
 ### The global `askAva` object
 
