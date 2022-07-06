@@ -1,4 +1,4 @@
 - Integrated Platform
   - [[Client-Side-Marketing-API|Client-Side-Marketing-API]]
-  - [Datalayer](./Integrated Platform/Datalayer/Datalayer-index.md)
-    - [[Examples|Examples]]
+  - [[Datalayer|Datalayer]]
+    - [[Datalayer Examples|Datalayer Examples]]
