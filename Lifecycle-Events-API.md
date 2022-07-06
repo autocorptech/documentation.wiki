@@ -73,10 +73,10 @@ The AskAva API must have been successfully loaded before Lifecycle Event listene
 
 ```html
 <script>
-  const askAva = window.askAva = (
+  window.askAva = (
      window.askAva || {}
   );
-  askAva.onload = registerEvents;
+  window.askAva.onload = registerEvents;
 </script>
 <script
   src="https://assets.askava.ai/v2/api.js?widgetId=<your-widget-id>"
@@ -189,8 +189,8 @@ The AskAva API script (`api.js`) will look for a custom attribute on the loading
       })
     }
 
-    const askAva = window.askAva = (window.askAva || {});
-    askAva.onload = registerEvents;
+    window.askAva = (window.askAva || {});
+    window.askAva.onload = registerEvents;
 
     const sc = document.createElement('script');
     sc.type = "application/javascript";
