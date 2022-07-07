@@ -1,0 +1,20 @@
+{
+    "name": "@autocorp/documentation-wiki",
+    "version": "0.0.1",
+    "description": "Generates GitHub wiki sidebar from file structure",
+    "bundledDependencies": [
+        "@autocorp/github-wiki-sidebar-generator@*"
+    ],
+    "dependencies": {
+        "@autocorp/github-wiki-sidebar-generator": "workspace:*"
+    },
+    "scripts": {
+        "build": "github-wiki-sidebar-generator"
+    },
+    "watch": {
+        "build": "../github-wiki-sidebar-generator/lib/**/*"
+    },
+    "devDependencies": {
+        "npm-watch": "^0.11.0"
+    }
+}

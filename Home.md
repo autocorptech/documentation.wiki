@@ -2,7 +2,8 @@
 
 ## Integrated Platform
 
-- [[Client-Side-Marketing-API|Client-Side-Marketing-API]]
+- [[Client-Side-Marketing|Client-Side-Marketing]]
+- [[Lifecycle-Events-API|Lifecycle-Events-API]]
 
 ### Datalayer
 
